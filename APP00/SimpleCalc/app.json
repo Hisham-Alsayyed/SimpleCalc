@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "3bd4a2c7-ea8e-46c3-a0fe-3afadbd75f72"
+      }
+    },
+    "owner": "hisham_sm",
+    "android": {
+      "package": "com.hisham_sm.simplecalc"
+    }
+  }
+}
